@@ -1,8 +1,10 @@
+import random
+
+
 class Bank():
 
     
     def __init__(self):
-        self.balance = 0
         print("""
         Welcome to AFBank! How may we be of service:
         1. Signup
@@ -25,6 +27,15 @@ class Bank():
                 continue
 
 
+    def signup(self):
+        self.name = input("Enter your name: ")
+        self.email = input("Enter your email: ")
+        self.password = input("Enter your password: ")
+        self.account_no =   random.randint(1000000000, 9999999999)
+        self.balance = 0
+
+
+    
     def deposit(self):
         self.amount = float(input("Enter the amount you wish to deposit: "))
         if self.amount <= 0:
