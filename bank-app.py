@@ -1,4 +1,15 @@
 import random
+import mysql.connector as sql
+
+conn = sql.connect(
+    host = "localhost",
+    user = "root",
+    password = "",
+    port = 3306,
+    database = "customers"
+)
+
+cursor = conn.cursor()
 
 
 class Bank():
