@@ -17,7 +17,7 @@ class Bank():
     
     def __init__(self):
         print("""
-        Welcome to AFBank! How may we be of service:
+        Welcome to FakeBank Plc! How may we be of service:
         1. Signup
         2. Signin
         3. Quit
@@ -52,7 +52,7 @@ class Bank():
     def signin(self):
         self.identifier = input("Enter your email: ")
         self.password = input("Enter your password: ")
-        
+
 
     
     def deposit(self):
