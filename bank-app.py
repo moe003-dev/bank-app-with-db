@@ -44,7 +44,13 @@ class Bank():
         self.password = input("Enter your password: ")
         self.account_no =   random.randint(1000000000, 9999999999)
         self.balance = 0
+        # write the collected data into my database
+        cursor.execute("INSERT INTO customers (name, email, password, account_no, balance) VALUES (%s, %s, %s, %s, %s)", (self.name, self.email, self.password, self.account_no, self.balance))
+        conn.commit()
 
+
+    def signin(self):
+        
 
     
     def deposit(self):
