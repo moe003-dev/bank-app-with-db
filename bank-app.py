@@ -50,6 +50,8 @@ class Bank():
 
 
     def signin(self):
+        self.identifier = input("Enter your email: ")
+        self.password = input("Enter your password: ")
         
 
     
